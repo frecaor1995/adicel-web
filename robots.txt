@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adicel.com.co/sitemap.xml
